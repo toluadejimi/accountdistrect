@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("ace-log-theme");
+          document.documentElement.setAttribute("data-theme", t === "light" || t === "dark" ? t : "dark");
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+    <style>
+      .brand-logo{display:inline-flex;align-items:center;line-height:0}
+      .brand-logo img{display:block;height:72px;width:auto;max-width:260px;object-fit:contain}
+      .brand-logo .brand-logo__dark{display:none}
+      [data-theme="dark"] .brand-logo .brand-logo__light{display:none}
+      [data-theme="dark"] .brand-logo .brand-logo__dark{display:block}
+      .page-loader__stack{display:flex;flex-direction:column;align-items:center;gap:22px}
+    </style>
+    <title>acctdistrict – Premium Digital Accounts</title>
+    <meta name="description" content="Premium social media accounts with real followers and verified status. Instant delivery guaranteed.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta property="og:title" content="acctdistrict – Premium Social Media Accounts">
+  <meta name="twitter:title" content="acctdistrict – Premium Social Media Accounts">
+  <meta property="og:description" content="Premium social media accounts with real followers and verified status. Instant delivery guaranteed.">
+  <meta name="twitter:description" content="Premium social media accounts with real followers and verified status. Instant delivery guaranteed.">
+  <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/b54a3b2a-f9c7-461f-b2aa-4d01840a947c/id-preview-f73089cd--19023053-0286-40c3-903e-56e2e3f3604e.lovable.app-1772993682847.png">
+  <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/b54a3b2a-f9c7-461f-b2aa-4d01840a947c/id-preview-f73089cd--19023053-0286-40c3-903e-56e2e3f3604e.lovable.app-1772993682847.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+</head>
+  <body>
+    <div id="page-loader" class="page-loader" role="status" aria-live="polite" aria-busy="true">
+      <div class="page-loader__stack">
+        <span class="brand-logo brand-logo--loader">
+          <img src="/brand/logo-light.png" alt="" class="brand-logo__light">
+          <img src="/brand/logo-dark.png" alt="" class="brand-logo__dark">
+        </span>
+      <div class="page-loader__inner">
+        <div class="page-loader__ring" aria-hidden="true"></div>
+        <div class="page-loader__core" aria-hidden="true"></div>
+        <span class="page-loader__label">Loading</span>
+      </div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

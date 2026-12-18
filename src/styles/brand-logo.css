@@ -1,0 +1,45 @@
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.brand-logo img {
+  display: block;
+  height: 42px;
+  width: auto;
+  max-width: min(240px, 52vw);
+  object-fit: contain;
+}
+
+.brand-logo .brand-logo__dark { display: none; }
+
+[data-theme="dark"] .brand-logo .brand-logo__light { display: none; }
+[data-theme="dark"] .brand-logo .brand-logo__dark { display: block; }
+
+.brand-logo--nav img { height: 48px; }
+.brand-logo--footer img { height: 56px; }
+.brand-logo--auth img { height: 58px; }
+.brand-logo--sidebar img { height: 46px; max-width: 176px; }
+.brand-logo--topbar img { height: 36px; }
+.brand-logo--loader img { height: 72px; max-width: 260px; }
+.brand-logo--chip img { height: 28px; }
+
+.auth-mobile-brand {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .auth-mobile-brand {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 18px;
+  }
+}
+
+.page-loader__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}

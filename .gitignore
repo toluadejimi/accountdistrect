@@ -1,0 +1,24 @@
+# dependencies and builds
+node_modules
+vendor
+dist
+
+# secrets
+.env
+.env.*
+!.env.example
+backend/.env
+mini-laravel/.env
+
+# local databases
+*.sqlite
+*.sqlite-journal
+
+# laravel storage symlink (points at another machine path)
+backend/public/storage
+
+# os and logs
+.DS_Store
+logs
+*.log
+storage/*.key
