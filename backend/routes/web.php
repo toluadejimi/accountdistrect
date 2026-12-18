@@ -6,7 +6,7 @@ use Illuminate\Support\Facades\Route;
 |--------------------------------------------------------------------------
 | React SPA (Vite build in public/)
 |--------------------------------------------------------------------------
-| After `npm run build`, copy dist/* into backend/public/ (index.html + assets/).
+| npm run build writes the React app into this public folder (index.html + assets/).
 | With VITE_API_URL empty, the browser only calls same-origin /api/... (no separate
 | backend host in DevTools). Fallback serves index.html for client-side routes.
 |--------------------------------------------------------------------------

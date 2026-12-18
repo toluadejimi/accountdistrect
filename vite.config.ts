@@ -31,6 +31,12 @@ export default defineConfig(({ mode }) => {
 
   return {
     base,
+    // The built site is part of the Laravel app. Document root stays backend/public.
+    // emptyOutDir must stay false: that folder also holds index.php, .htaccess, and storage.
+    build: {
+      outDir: path.resolve(__dirname, "backend/public"),
+      emptyOutDir: false,
+    },
     server: {
       host: "127.0.0.1",
       port: 8080,

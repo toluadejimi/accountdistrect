@@ -1,8 +1,6 @@
-# ── Apache: SPA fallback for STATIC hosting only (Vite copies this to dist/) ──
-# If your document root is Laravel public/, do NOT use this file — use
-# backend/public/.htaccess only. Laravel + Route::fallback serves the SPA.
-#
-# This file prevents /api, /sanctum, /up from being rewritten to index.html.
+# Apache SPA fallback for a static host that is NOT Laravel.
+# backend/public/.htaccess is the one to use when the site lives inside Laravel.
+# This file is kept outside public/ so a production build cannot overwrite Laravel's rules.
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
